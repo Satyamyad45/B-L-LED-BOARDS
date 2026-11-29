@@ -1,0 +1,8 @@
+{
+  "name": "B L LED NAME PLATES",
+  "description": "Bespoke architectural LED name plates — customize fonts, materials, shapes, illumination intensity, and order with doorstep home delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
